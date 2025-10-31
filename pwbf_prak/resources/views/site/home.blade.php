@@ -4,7 +4,7 @@
 <!-- Hero Section -->
 <div class="hero" style="
     background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
-                      url('{{ asset('images/fotbang.jpg') }}');
+    url('{{ asset('images/fotbang.jpg') }}');
     background-size: cover;
     background-position: center;
     height: 100vh;
